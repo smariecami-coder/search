@@ -1,0 +1,110 @@
+header{
+ 
+    height: 60px;
+    width: 100%;
+}
+nav{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    list-style: none;    
+}
+nav ul {
+
+    display: flex;
+
+
+}
+nav a {
+    list-style: none;
+    text-decoration: none;
+}
+
+nav ul li {
+    margin:10px;
+    list-style: none;
+}
+
+img{
+    height: 13px;
+    width: 13px;
+}
+
+.sec1{
+    height: 150px;
+    display: flex;
+    align-items: center;
+    text-align: center;
+    justify-content: center;
+    flex-direction: column;
+}
+
+.titulo{
+    text-align: center;
+    
+}
+
+.ico1{
+    display: flex;
+}
+
+.titulo2 {
+    
+    display: flex;
+    border-bottom: 1px solid black;
+    width: 38%;
+
+}
+
+.texto1 {
+    text-align: center;
+    margin-left: 3%;
+}
+#sea input{
+    border: none;
+    outline: none;
+}
+
+.nice{
+	 display: flex;
+    justify-content: center;
+	width: 87%;
+	gap:50px;
+}
+.nice button {
+		
+		border:none;
+		border-right:1px solid black;
+		background:none;
+}
+.nice2 button{
+	
+	border:none;
+	padding:10px;
+	
+}
+button:hover{
+		
+		background:orange;
+		border-radius:10px;
+}
+
+.big{
+	
+	    height: 250px;
+    width: 250px;
+    background: orange;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+}
+
+#res {
+	margin-top:8%;
+	display:flex;
+	justify-content:center;
+	gap:50px;
+	align-items:center;
+	
+}
